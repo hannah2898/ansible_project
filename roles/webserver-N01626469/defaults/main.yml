@@ -1,0 +1,9 @@
+---
+# defaults file for webserver-N01626469
+apache_package: apache2
+web_root: /var/www/html
+file_mode: '0444'
+fqdn_map:
+  vm1: "n01626469-linuxvm1.canadacentral.cloudapp.azure.com"
+  vm2: "n01626469-linuxvm2.canadacentral.cloudapp.azure.com"
+  vm3: "n01626469-linuxvm3.canadacentral.cloudapp.azure.com"

@@ -1,0 +1,9 @@
+---
+- name: Apply profile config
+  hosts: linux
+  become: true
+  roles:
+    - profile-N6469
+    - user-N01626469
+    - datadisk-N01626469
+    - webserver-N01626469

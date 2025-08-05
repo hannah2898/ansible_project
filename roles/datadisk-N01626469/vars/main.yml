@@ -1,0 +1,7 @@
+---
+# vars file for datadisk-N01626469
+disk_device: /dev/sdc  
+part1_mount: /part1
+part2_mount: /part2
+part1_size: 4096
+part2_size: 5120

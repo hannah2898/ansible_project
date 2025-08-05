@@ -1,0 +1,6 @@
+---
+# handlers file for webserver-N01626469
+- name: Restart Apache
+  ansible.builtin.service:
+    name: httpd
+    state: restarted

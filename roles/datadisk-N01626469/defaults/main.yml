@@ -1,0 +1,3 @@
+---
+# defaults file for datadisk-N01626469
+datadisk_device: /dev/sdc

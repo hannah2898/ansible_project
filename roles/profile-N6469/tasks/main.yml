@@ -1,0 +1,10 @@
+---
+# tasks file for profile-N6469
+- name: Append test block and TMOUT variable to /etc/profile
+  blockinfile:
+    path: /etc/profile
+    block: |
+      # Test block added by Ansible……Hanna George
+      export TMOUT=1500
+    marker: "# {mark} ANSIBLE MANAGED BLOCK: profile-N6469"
+  become: true

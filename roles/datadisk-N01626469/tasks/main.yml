@@ -1,0 +1,45 @@
+---
+# tasks file for datadisk-N01626469
+- name: Create partitions on data disk
+  ansible.builtin.parted:
+    device: "{{ datadisk_device }}"
+    number: "{{ item.number }}"
+    label: gpt
+    part_start: "{{ item.part_start }}"
+    part_end: "{{ item.part_end }}"
+    part_type: primary
+    fs_type: "{{ item.fs_type }}"
+    state: present
+  loop:
+    - { number: 1, part_start: '1MiB', part_end: '4096MiB', fs_type: 'xfs' }
+    - { number: 2, part_start: '4097MiB', part_end: '9216MiB', fs_type: 'ext4' }
+
+- name: Format /dev/sdc1 with XFS
+  filesystem:
+    fstype: xfs
+    dev: "{{ disk_device }}1"
+
+- name: Format /dev/sdc2 with EXT4
+  filesystem:
+    fstype: ext4
+    dev: "{{ disk_device }}2"
+
+- name: Create mount points
+  file:
+    path: "{{ item }}"
+    state: directory
+    mode: '0755'
+  loop:
+    - "{{ part1_mount }}"
+    - "{{ part2_mount }}"
+
+- name: Mount partitions and persist them
+  mount:
+    path: "{{ item.path }}"
+    src: "{{ item.src }}"
+    fstype: "{{ item.fstype }}"
+    state: mounted
+    opts: defaults
+  loop:
+    - { path: "{{ part1_mount }}", src: "{{ disk_device }}1", fstype: xfs }
+    - { path: "{{ part2_mount }}", src: "{{ disk_device }}2", fstype: ext4 }

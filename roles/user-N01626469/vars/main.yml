@@ -1,0 +1,7 @@
+---
+# vars file for user-N01626469
+admin_group: cloudadmins
+users:
+  - user100
+  - user200
+  - user300
