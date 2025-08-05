@@ -1,0 +1,97 @@
+[33mcommit e126793ad887647a369d49a83b9a53fa41456916[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Hanna <hannaelsa28@gmail.com>
+Date:   Mon Aug 4 23:38:24 2025 -0400
+
+    Initial commit
+
+ inventory                                                                                                      |    7 [32m+[m
+ ls                                                                                                             |    3 [32m+[m
+ playbook.yml                                                                                                   |    9 [32m+[m
+ roles/datadisk-N01626469/README.md                                                                             |   38 [32m+[m
+ roles/datadisk-N01626469/defaults/main.yml                                                                     |    3 [32m+[m
+ roles/datadisk-N01626469/handlers/main.yml                                                                     |    2 [32m+[m
+ roles/datadisk-N01626469/meta/main.yml                                                                         |   52 [32m++[m
+ roles/datadisk-N01626469/tasks/main.yml                                                                        |   45 [32m+[m
+ roles/datadisk-N01626469/tests/inventory                                                                       |    2 [32m+[m
+ roles/datadisk-N01626469/tests/test.yml                                                                        |    5 [32m+[m
+ roles/datadisk-N01626469/vars/main.yml                                                                         |    7 [32m+[m
+ roles/profile-N6469/README.md                                                                                  |   38 [32m+[m
+ roles/profile-N6469/defaults/main.yml                                                                          |    2 [32m+[m
+ roles/profile-N6469/handlers/main.yml                                                                          |    2 [32m+[m
+ roles/profile-N6469/meta/main.yml                                                                              |   52 [32m++[m
+ roles/profile-N6469/tasks/main.yml                                                                             |   10 [32m+[m
+ roles/profile-N6469/tests/inventory                                                                            |    2 [32m+[m
+ roles/profile-N6469/tests/test.yml                                                                             |    5 [32m+[m
+ roles/profile-N6469/vars/main.yml                                                                              |    2 [32m+[m
+ roles/user-N01626469/README.md                                                                                 |   38 [32m+[m
+ roles/user-N01626469/defaults/main.yml                                                                         |    2 [32m+[m
+ roles/user-N01626469/handlers/main.yml                                                                         |    2 [32m+[m
+ roles/user-N01626469/meta/main.yml                                                                             |   52 [32m++[m
+ roles/user-N01626469/tasks/main.yml                                                                            |   17 [32m+[m
+ roles/user-N01626469/tests/inventory                                                                           |    2 [32m+[m
+ roles/user-N01626469/tests/test.yml                                                                            |    5 [32m+[m
+ roles/user-N01626469/vars/main.yml                                                                             |    7 [32m+[m
+ roles/webserver-N01626469/README.md                                                                            |   38 [32m+[m
+ roles/webserver-N01626469/defaults/main.yml                                                                    |    9 [32m+[m
+ roles/webserver-N01626469/files/52.228.19.228.html                                                             |    1 [32m+[m
+ roles/webserver-N01626469/files/52.228.22.32.html                                                              |    1 [32m+[m
+ roles/webserver-N01626469/files/52.228.8.226.html                                                              |    1 [32m+[m
+ roles/webserver-N01626469/handlers/main.yml                                                                    |    6 [32m+[m
+ roles/webserver-N01626469/meta/main.yml                                                                        |   52 [32m++[m
+ roles/webserver-N01626469/tasks/main.yml                                                                       |   19 [32m+[m
+ roles/webserver-N01626469/tests/inventory                                                                      |    2 [32m+[m
+ roles/webserver-N01626469/tests/test.yml                                                                       |    5 [32m+[m
+ roles/webserver-N01626469/vars/main.yml                                                                        |    2 [32m+[m
+ terraform_ansible/.terraform.lock.hcl                                                                          |   60 [32m++[m
+ terraform_ansible/.terraform/modules/modules.json                                                              |    1 [32m+[m
+ terraform_ansible/.terraform/providers/registry.terraform.io/hashicorp/azurerm/3.117.1/linux_amd64/LICENSE.txt |  375 [32m++++++++[m
+ .../registry.terraform.io/hashicorp/azurerm/3.117.1/linux_amd64/terraform-provider-azurerm_v3.117.1_x5         |  Bin [31m0[m -> [32m233656320[m bytes
+ terraform_ansible/.terraform/providers/registry.terraform.io/hashicorp/null/3.2.4/linux_amd64/LICENSE.txt      |  375 [32m++++++++[m
+ .../providers/registry.terraform.io/hashicorp/null/3.2.4/linux_amd64/terraform-provider-null_v3.2.4_x5         |  Bin [31m0[m -> [32m15335576[m bytes
+ terraform_ansible/.terraform/providers/registry.terraform.io/hashicorp/random/3.7.2/linux_amd64/LICENSE.txt    |  375 [32m++++++++[m
+ .../providers/registry.terraform.io/hashicorp/random/3.7.2/linux_amd64/terraform-provider-random_v3.7.2_x5     |  Bin [31m0[m -> [32m15663256[m bytes
+ terraform_ansible/backend.tf                                                                                   |    8 [32m+[m
+ terraform_ansible/main.tf                                                                                      |   79 [32m++[m
+ terraform_ansible/modules/common-n01626469/main.tf                                                             |   22 [32m+[m
+ terraform_ansible/modules/common-n01626469/outputs.tf                                                          |   11 [32m+[m
+ terraform_ansible/modules/common-n01626469/variables.tf                                                        |   13 [32m+[m
+ terraform_ansible/modules/database-n01626469/main.tf                                                           |   31 [32m+[m
+ terraform_ansible/modules/database-n01626469/outputs.tf                                                        |   13 [32m+[m
+ terraform_ansible/modules/database-n01626469/variables.tf                                                      |   15 [32m+[m
+ terraform_ansible/modules/datadisk-n01703429/main.tf                                                           |   17 [32m+[m
+ terraform_ansible/modules/datadisk-n01703429/outputs.tf                                                        |    3 [32m+[m
+ terraform_ansible/modules/datadisk-n01703429/variables.tf                                                      |    7 [32m+[m
+ terraform_ansible/modules/loadbalancer-n01626469/main.tf                                                       |   55 [32m++[m
+ terraform_ansible/modules/loadbalancer-n01626469/outputs.tf                                                    |    3 [32m+[m
+ terraform_ansible/modules/loadbalancer-n01626469/variables.tf                                                  |    7 [32m+[m
+ terraform_ansible/modules/network-n01626469/main.tf                                                            |   84 [32m++[m
+ terraform_ansible/modules/network-n01626469/outputs.tf                                                         |   17 [32m+[m
+ terraform_ansible/modules/network-n01626469/variables.tf                                                       |    6 [32m+[m
+ terraform_ansible/modules/rgroup-n01626469/main.tf                                                             |    6 [32m+[m
+ terraform_ansible/modules/rgroup-n01626469/outputs.tf                                                          |    3 [32m+[m
+ terraform_ansible/modules/rgroup-n01626469/variables.tf                                                        |    5 [32m+[m
+ terraform_ansible/modules/vmlinux-n01626469/.terraform.lock.hcl                                                |   40 [32m+[m
+ .../.terraform/providers/registry.terraform.io/hashicorp/azurerm/4.37.0/linux_amd64/LICENSE.txt                |  375 [32m++++++++[m
+ .../providers/registry.terraform.io/hashicorp/azurerm/4.37.0/linux_amd64/terraform-provider-azurerm_v4.37.0_x5 |  Bin [31m0[m -> [32m228339896[m bytes
+ .../vmlinux-n01626469/.terraform/providers/registry.terraform.io/hashicorp/null/3.2.4/linux_amd64/LICENSE.txt  |  375 [32m++++++++[m
+ .../providers/registry.terraform.io/hashicorp/null/3.2.4/linux_amd64/terraform-provider-null_v3.2.4_x5         |  Bin [31m0[m -> [32m15335576[m bytes
+ terraform_ansible/modules/vmlinux-n01626469/main.tf                                                            |  119 [32m+++[m
+ terraform_ansible/modules/vmlinux-n01626469/outputs.tf                                                         |   26 [32m+[m
+ terraform_ansible/modules/vmlinux-n01626469/variables.tf                                                       |   17 [32m+[m
+ terraform_ansible/modules/vmwindows-n01703429/main.tf                                                          |   76 [32m++[m
+ terraform_ansible/modules/vmwindows-n01703429/outputs.tf                                                       |   18 [32m+[m
+ terraform_ansible/modules/vmwindows-n01703429/variables.tf                                                     |    4 [32m+[m
+ terraform_ansible/outputs.tf                                                                                   |   32 [32m+[m
+ terraform_ansible/providers.tf                                                                                 |   13 [32m+[m
+ terraform_ansible/terraform.tfstate                                                                            | 2556 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ terraform_ansible/terraform.tfstate.1753845799.backup                                                          | 2784 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ terraform_ansible/terraform.tfstate.1753848432.backup                                                          |   46 [32m+[m
+ terraform_ansible/terraform.tfstate.1754071376.backup                                                          | 2623 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ terraform_ansible/terraform.tfstate.1754072483.backup                                                          | 2623 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ terraform_ansible/terraform.tfstate.1754102380.backup                                                          | 2623 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ terraform_ansible/terraform.tfstate.1754102832.backup                                                          | 2623 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ terraform_ansible/terraform.tfstate.1754342930.backup                                                          | 2627 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ terraform_ansible/terraform.tfstate.backup                                                                     |   37 [32m+[m
+ terraform_ansible/terraform.tfvars                                                                             |    3 [32m+[m
+ terraform_ansible/variables.tf                                                                                 |    5 [32m+[m
+ 90 files changed, 21783 insertions(+)
