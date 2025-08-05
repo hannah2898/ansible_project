@@ -1,0 +1,6 @@
+.terraform/
+*.zip
+*.x5
+*.tar.gz
+*.exe
+*.bin
