@@ -64,3 +64,4 @@ __pycache__/
 *.exe
 *.bin
 .terraform/
+*.x5
